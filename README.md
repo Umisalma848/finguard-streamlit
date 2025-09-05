@@ -2,11 +2,19 @@
 
 **A hackathon project for SEBI Safe Space theme - protecting investors from securities fraud in the digital age.**
 
-![FinGuard Banner](c:\Users\asus\OneDrive\Pictures\Screenshots\Screenshot 2025-09-05 125628.png)
+<p align="center">
+<img width="653" height="347" alt="Screenshot 2025-09-05 125628" src="https://github.com/user-attachments/assets/0d8e9337-8392-42e7-bc89-7573756afb80" />
+</p>
 
 ## 🎯 Project Overview
 
 FinGuard is an intelligent fraud detection prototype designed to identify and flag potentially fraudulent securities content across social media platforms. Built specifically for the SEBI Safe Space hackathon, this system helps protect retail investors from falling victim to investment scams and fraudulent advisory services.
+
+## 🎥 Demo Video
+👉 [Watch the demo here]
+
+https://github.com/user-attachments/assets/f955ead5-395a-4a28-9272-821ddab6a273
+
 
 ## ✨ Key Features
 
